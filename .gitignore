@@ -10,3 +10,8 @@ vercel.json
 # Keep existing ignores from subdirectories
 # Backend and frontend have their own .gitignore files
 
+
+# Local vector store data
+documind-backend/chroma_db/
+**/chroma_db/
+chroma_db/
